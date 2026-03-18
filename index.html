@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pijus Sadhukhan | Cinematic Portfolio</title>
+    <!-- Modern Font Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons (Essential for Visuals) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scroll-progress" id="progress-bar"></div>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">PS.</a>
+            <nav class="nav-links" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certificates" class="nav-link">Certificates</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="CV.pdf" download="Pijus_CV.pdf" class="glow-btn nav-btn">Download CV</a>
+            </nav>
+            <button class="mobile-toggle" id="menu-toggle"><i class="ph-bold ph-list"></i></button>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero-section">
+        <div class="spline-container" data-spline="https://my.spline.design/nexbotrobotcharacterconcept-PLE1i61Gdzmp6rtMwKHtwwzy/">
+            <div class="spline-loading"></div>
+            <div class="spline-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text glass-panel">
+                <span class="role">AI Creator | Digital Marketer | Front-End Developer</span>
+                <h1 class="name">Pijus Sadhukhan</h1>
+                <p class="tagline">Merging AI innovation with creative design and strategic marketing to build futuristic digital experiences.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="glow-btn primary">Explore My Work <i class="ph-bold ph-arrow-right"></i></a>
+                    <a href="CV.pdf" download class="glow-btn">Resume <i class="ph-bold ph-download-simple"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"><div class="wheel"></div></div>
+            <span>Discover</span>
+        </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION -->
+    <section id="about" class="section-padding about-section">
+        <div class="container about-grid">
+            <div class="about-image-wrapper">
+                <div class="image-container neon-border">
+                    <img src="profile.png" alt="Pijus" class="profile-img">
+                    <div class="image-glow"></div>
+                </div>
+            </div>
+            <div class="about-content">
+                <h2 class="section-title">Visionary Perspective</h2>
+                <div class="glass-panel about-text">
+                    <p><strong>Pijus Sadhukhan</strong> is a BBA Digital Marketing student at Brainware University, bridging the gap between advanced technology and human-centric design.</p>
+                    <p>I specialize in AI Tool Integration, SEO Optimization, and UI/UX Design, focusing on creating seamless, high-performance web solutions for the modern era.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SKILLS SECTION -->
+    <section id="skills" class="section-padding skills-section">
+        <div class="container text-center">
+            <h2 class="section-title">My Arsenal</h2>
+            <p class="section-subtitle mx-auto">Mastery over the digital tools of tomorrow.</p>
+            <div class="skills-grid">
+                <div class="skill-card glass-panel"><i class="ph ph-brain"></i><h3>AI Implementation</h3></div>
+                <div class="skill-card glass-panel"><i class="ph ph-code"></i><h3>Web Development</h3></div>
+                <div class="skill-card glass-panel"><i class="ph ph-megaphone"></i><h3>Digital Marketing</h3></div>
+                <div class="skill-card glass-panel"><i class="ph ph-magnifying-glass"></i><h3>SEO Strategy</h3></div>
+                <div class="skill-card glass-panel"><i class="ph ph-palette"></i><h3>UI/UX Design</h3></div>
+                <div class="skill-card glass-panel"><i class="ph ph-video-camera"></i><h3>Video Editing</h3></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION -->
+    <section id="projects" class="section-padding projects-section">
+        <div class="container">
+            <h2 class="section-title text-center">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-img-box"><img src="proj_ai_cgi.png" alt="CGI Ads"></div>
+                    <div class="project-info">
+                        <h3>AI CGI Ads Creation</h3>
+                        <p>High-end cinematic 3D product advertisements generated using AI and Spline modeling for viral marketing campaigns.</p>
+                        <div class="tech-list">
+                            <span class="tech-badge">Spline 3D</span><span class="tech-badge">AI Generation</span><span class="tech-badge">After Effects</span>
+                        </div>
+                        <a href="#" class="glow-btn">View Case Study</a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card reverse">
+                    <div class="project-img-box"><img src="proj_webdev.png" alt="Web Dev"></div>
+                    <div class="project-info">
+                        <h3>Next-Gen Portfolio</h3>
+                        <p>A fully responsive, glassmorphic portfolio website using Vite, React, and advanced CSS for premium visual storytelling.</p>
+                        <div class="tech-list">
+                            <span class="tech-badge">React</span><span class="tech-badge">Vite</span><span class="tech-badge">Framer Motion</span>
+                        </div>
+                        <a href="#" class="glow-btn">Live Preview</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CERTIFICATES SECTION -->
+    <section id="certificates" class="section-padding certificates-section">
+        <div class="container">
+            <h2 class="section-title text-center">Verified Achievements</h2>
+            <div class="certificates-grid">
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="ph ph-certificate"></i></div>
+                    <span class="cert-issuer">Microsoft</span>
+                    <h3 class="cert-title">Digital Marketing Specialization</h3>
+                    <a href="cert_1.pdf" target="_blank" class="glow-btn">View PDF</a>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="ph ph-medal"></i></div>
+                    <span class="cert-issuer">Professional</span>
+                    <h3 class="cert-title">AI for Business Professionals</h3>
+                    <a href="AI for Business Professionals.pdf" target="_blank" class="glow-btn">View PDF</a>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon"><i class="ph ph-star"></i></div>
+                    <span class="cert-issuer">UI/UX Designer</span>
+                    <h3 class="cert-title">UX/UI Design Fundamentals</h3>
+                    <a href="cert_ux_ui.pdf" target="_blank" class="glow-btn">View PDF</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. CONTACT SECTION -->
+    <section id="contact" class="section-padding contact-section">
+        <div class="container contact-container">
+            <h2 class="section-title text-center">Start a Conversation</h2>
+            <form class="contact-form" action="mailto:pijussadhukhan2006@gmail.com" method="post" enctype="text/plain">
+                <input type="text" placeholder="Full Name" class="form-input" required>
+                <input type="email" placeholder="Email Address" class="form-input" required>
+                <textarea placeholder="Your Message" class="form-input" required></textarea>
+                <button type="submit" class="glow-btn primary">Transmit Message <i class="ph-bold ph-paper-plane-tilt"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container text-center">
+            <div class="footer-links">
+                <a href="https://github.com/pijussadhukhan" target="_blank"><i class="ph-bold ph-github-logo"></i></a>
+                <a href="https://linkedin.com/in/pijus-sadhukhan" target="_blank"><i class="ph-bold ph-linkedin-logo"></i></a>
+                <a href="mailto:pijussadhukhan2006@gmail.com"><i class="ph-bold ph-envelope-simple"></i></a>
+            </div>
+            <p>&copy; 2025 Pijus Sadhukhan | Powered by AI & Innovation</p>
+        </div>
+    </footer>
+
+    <!-- Typos fixed: renamed from seript.js to script.js -->
+    <script src="script.js"></script>
+</body>
+</html>
